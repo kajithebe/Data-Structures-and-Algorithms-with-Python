@@ -1,0 +1,8 @@
+num1 = int(input())
+num2 = int(input())
+print(f"{num1} + {num2} is {num1 + num2}")
+print(f"{num1} - {num2} is {num1 - num2}")
+print(f"{num1} * {num2} is {num1 * num2}")
+print(f"{num1} / {num2} is {num1 / num2}")
+print(f"{num1} % {num2} is {num1 % num2}")
+print(f"{num1} ^ {num2} is {num1 ** num2}")
